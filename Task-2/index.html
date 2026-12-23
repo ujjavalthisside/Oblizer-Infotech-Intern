@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="fullname"/>
+            <br><br>
+            
+              <label for="fname">Father's Name:</label>
+            <input type="text" id="fname" name="father'sname" />
+            <br><br>
+              <label for="mname">Mother's Name:</label>
+            <input type="text" id="mname" name="mother'sname" />
+            <br><br>
+          <label for="dob">Date Of Birth:</label>
+            <input type="date" id="dob" />
+            <br><br>
+           <label for="pfp">Profile Photo:</label>
+           <input type="file" name="photo" accept="image/*"/>
+           <br><br>
+          <label>Gender:</label>  
+          <lable for="male"> Male</lable>
+          <input type="radio" name="gender"  value="male" id="male">
+          <lable for="female"> Female</lable>
+          <input type="radio" name="gender"  value="female" id="female">
+          <lable for="other">Other</lable>
+          <input type="radio" name="gender"  value="Other" id="other">
+        </fieldset>
+        <fieldset>
+          <legend>Contact Information</legend>
+            <label for="email">Email Addres</label>
+            <input type="email" id="email" name="email" />
+             <br><br>
+
+              <label for="number">Mobile Number:</label>
+            <input type="tel" id="number" name="mobilenumber" />
+             <br><br>
+
+            <label for="address">Address:</label>
+            <textarea id="address" name="address" rows="3" cols="30"></textarea>
+             <br><br>
+
+             <label for="city">City:</label>
+             <input type="text" name="city" id="city" />
+             <br><br>
+
+             <label> State:</label>
+             <select name="state">
+              <option>Select State</option>
+              <option>Uttar Pradesh</option>
+              <option>Delhi</option>
+              <option>Haryana</option>
+
+              
+             </select>
+             <br><br>
+             <label>Pincode:</label>
+             <input type="text" name="pincode"  pattern="[0-9]{6}"/>
+
+
+        </fieldset>
+        <br>
+        <fieldset>
+          <legend>Education</legend>
+          <label>Course:</label>
+          <select name="course">
+            <option>Select Course</option>
+            <option>B.tech</option>
+            <option>MCA</option>
+            <option>BBA</option>
+           <option>BCA</option>
+
+          </select>
+          <label>Qualification:</label>
+          <select name="Qualification">
+            <option>Select Qualification</option>
+            <option>10th</option>
+            <option>12th</option>
+            <option>Graduation</option>
+          </select>
+          <br><br>
+          <label>Hobbies:</label>
+
+                    <label>Reading</label>
+          <input type="checkbox" name="hobbies" value="reading"/>
+                    <label>Sports</label>
+          <input type="checkbox" name="sports" value="sports"/>     
+                         <label>Coding</label>
+          <input type="checkbox" name="coding" value="coding"/>
+          
+        </fieldset>
+        <br>
+        <fieldset>
+          <legend>Account Information</legend>
+          <label>Password:</label> 
+          <input type="password" name="password" minlength="6" required />
+          <br><br>
+          <input type="checkbox" name="terms" required />
+           I agree to Terms & Conditions.
+        </fieldset>
+        <br>
+       <button type="submit">Submit</button> 
+       <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
