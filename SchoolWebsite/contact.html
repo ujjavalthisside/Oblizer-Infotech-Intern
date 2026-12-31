@@ -1,76 +1,89 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Contact Us</title>
-    <link rel="stylesheet" href="style.css"/>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-
+<body id="top">
 
     <h1>Contact Us</h1>
-    
 
     <nav>
-        <a href="home.html">Home Page</a>
-        <a href="about.html">About Page</a>
-        <a href="course.html">Course & Class</a>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="course.html">Courses</a>
         <a href="facilities.html">Facilities</a>
-        <a href="gallery.html">Image Gallery</a>
-        <a href="contact.html">Contact Us</a>
-
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
     </nav>
 
+    <h2>Get In Touch</h2>
 
-    
-        <h2>School Information</h2>
+    <section class="contact-container">
 
-        <p><strong>Address:</strong> Fatehganj West, Uttar Pradesh, India</p>
+        <div class="contact-info">
 
-        <p><strong>Email:</strong>
-            <a href="mailto:school@example.com">
-                school@example.com
-            </a>
-        </p>
+            <h2>School Information</h2>
 
-        <p><strong>Phone:</strong> +91 XXXXXXXXXX</p>
-    
+            <p><strong>Address:</strong></p>
+            <p>Fatehganj West, Uttar Pradesh, India</p>
 
-    
-        <h2>Contact Form</h2>
+            <p><strong>Email:</strong></p>
+            <p>
+                <a href="mailto:school@example.com">
+                    school@example.com
+                </a>
+            </p>
 
-        <form action="#" method="post">
+            <p><strong>Phone:</strong></p>
+            <p>+91 XXXXXXXXXX</p>
 
-            <label for="name">Full Name:</label><br>
-            <input type="text" id="name" name="name"
-                   placeholder="Enter your name" required>
-            <br><br>
+        </div>
 
-            <label for="email">Email:</label><br>
-            <input type="email" id="email" name="email"
-                   placeholder="Enter your email" required>
-            <br><br>
+        <div class="contact-form">
 
-            <label for="phone">Phone Number:</label><br>
-            <input type="tel" id="phone" name="phone"
-                   placeholder="Enter your phone number">
-            <br><br>
+            <h2>Contact Form</h2>
 
-            <label for="message">Message:</label><br>
-            <textarea id="message" name="message"
-                      rows="5" cols="30"
-                      placeholder="Write your message"></textarea>
-            <br><br>
+            <form action="#" method="post">
 
-            <input type="submit" value="Submit">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" required>
 
-            <input type="reset" value="Reset">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
 
-        </form>
-    
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter your phone number">
 
+                <label for="message">Message:</label>
+                <textarea id="message" name="message"
+                          rows="5" placeholder="Write your message"></textarea>
+
+                <div class="form-buttons">
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <div class="top-button">
+        <a href="#top">Back to Top ↑</a>
+    </div>
+
+    <footer>
+        <p>Fatehganj West, Uttar Pradesh</p>
+        <p>Unique Model Inter College</p>
+        <p>Quality Education for All</p>
+    </footer>
 
 </body>
 </html>
